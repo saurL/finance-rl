@@ -1,0 +1,8 @@
+[package]
+name = "finance-rl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+rl = { git = "https://github.com/saurL/rl.git", branch = "main" }
